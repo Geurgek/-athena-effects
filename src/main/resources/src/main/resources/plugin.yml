@@ -1,0 +1,4 @@
+name: AthenaEffects
+version: 1.0
+main: me.athena.effects.AthenaEffectsPlugin
+api-version: 1.21
